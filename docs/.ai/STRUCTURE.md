@@ -16,6 +16,7 @@
 │   │   ├── AI_AGENT_GUIDELINE.md     # Guidelines for AI agent development.
 │   │   ├── CONFIGURATION.md          # CLI options and join/subsampling configuration.
 │   │   ├── FEATURES_OVERVIEW.md      # High-level capabilities overview.
+│   │   ├── GIT_CONVENTIONS.md        # Git workflow and commit conventions.
 │   │   ├── INSTALLATION.md           # Setup instructions for uv and pip.
 │   │   ├── MODULES.md                # Catalog of all 25 profiling modules.
 │   │   ├── REF.md                    # Reference links and paper citations.
