@@ -10,6 +10,7 @@ DOCS=(
   "docs/.ai/AI_AGENT_GUIDELINE.md"
   "docs/.ai/RULE.md"
   "docs/.ai/STRUCTURE.md"
+  "docs/.ai/GIT_CONVENTIONS.md"
 )
 
 HEADER="# Agent Guide

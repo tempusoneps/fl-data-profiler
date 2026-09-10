@@ -48,7 +48,6 @@ Tests should use small synthetic DataFrames with `Date`, features, and targets t
 #### Commit & Pull Request Guidelines
 
 - Keep commit messages short, clear, and imperative (e.g. `add --full CLI flag`, `rename alphalens documentation`, `update module registry`).
-- Never commit automatically without explicit user confirmation.
 
 #### Agent-Specific Instructions
 
