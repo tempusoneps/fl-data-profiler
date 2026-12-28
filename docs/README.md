@@ -12,7 +12,8 @@ fl-data-profiling
 │   ├── eda                      : Phân tích tổng quan, missing values, phân phối & heatmaps
 │   ├── statistics               : Thống kê mô tả, tương quan Pearson & phân vị nhãn
 │   ├── scipy                    : Kiểm định giả thuyết (t-test, ANOVA, Mann-Whitney, Chi-square)
-│   └── statsmodels              : Mô hình kinh tế lượng OLS/Logit, p-value & khoảng tin cậy 95%
+│   ├── statsmodels              : Mô hình kinh tế lượng OLS/Logit, p-value & khoảng tin cậy 95%
+│   └── causal_inference         : Suy luận nhân quả (Tigramite PCMCI+ DAG, DoWhy, EconML DML/CATE, Refutation)
 │
 ├── 2. Phân tích Tín hiệu & Nhân tố Tài chính (Alpha & Factor Analysis)
 │   ├── alphalens                : Factor tearsheet, Quantile returns, IC decay, Long-Short spread
@@ -77,6 +78,7 @@ fl-data-profiling
 | `statistics` | [`statistics.md`](statistics.md) | Descriptive Stats | Tương quan tuyến tính Pearson, thống kê mô tả, quantile profile |
 | `scipy` | [`scipy.md`](scipy.md) | Hypothesis Testing | Kiểm định p-value nghiêm ngặt (t-test, ANOVA, Kruskal, Chi-square, effect size) |
 | `statsmodels` | [`statsmodels.md`](statsmodels.md) | Econometrics | Mô hình hồi quy OLS/Logit, t-stat, p-value, khoảng tin cậy 95%, AIC/BIC |
+| `causal_inference` (hoặc `causal`, `dml`, `dowhy`) | [`causal_inference.md`](causal_inference.md) | Causal Inference | Khám phá DAG (Tigramite PCMCI+), ước lượng ATE/CATE (DoWhy + EconML DML), lọc Confounder/Collider & Refutation |
 | `kmean` (hoặc `kmeans_gpu`) | [`kmean.md`](kmean.md) | Clustering | Phân cụm cặp đặc trưng 2D và đo lường độ chính xác phân tách nhãn |
 | `visual_regions` | [`visual_regions.md`](visual_regions.md) | Rule Extraction | Trích xuất vùng quyết định 2D và sinh luật Bounding Box dạng if-then |
 | `signal_analysis` | [`signal_analysis.md`](signal_analysis.md) | Signal Evaluation | Xác suất rời rạc, chẩn đoán bẫy thị trường (Whipsaw/Reversal) & độ ổn định nhiều năm |

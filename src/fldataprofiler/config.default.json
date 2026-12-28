@@ -81,6 +81,23 @@
     "lightgbm": {
       "n_estimators": 100,
       "learning_rate": 0.05
+    },
+    "causal_inference": {
+      "max_rows": 10000,
+      "max_candidates": 12,
+      "graph_mode": "auto",
+      "tau_max": 2,
+      "pc_alpha": 0.05,
+      "estimator": "causal_forest_dml",
+      "cv_folds": 3,
+      "n_estimators": 60,
+      "max_refute_candidates": 8,
+      "refute_simulations": 10,
+      "significance_level": 0.05,
+      "max_target_classes": 3,
+      "dag_edges": [],
+      "confounders": [],
+      "effect_modifiers": []
     }
   }
 }

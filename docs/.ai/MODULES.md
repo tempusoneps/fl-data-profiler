@@ -24,6 +24,8 @@
 - **`scipy`**: Mathematical hypothesis testing ($t$-test, ANOVA $F$, Kruskal-Wallis, Mann-Whitney U, Chi-square, Cohen's $d$, Cramer's $V$).
 - **`statsmodels`**: Econometric OLS and Logit regression: $eta$ coefficients, standard errors, $t$-statistics, $p$-values, 95% confidence intervals, AIC/BIC.
 
+- **`causal_inference`** (aliases: `causal`, `causality`, `dml`, `dowhy`): López de Prado-inspired causal factor profiling combining Tigramite `PCMCI+` time-series DAG discovery, DoWhy backdoor identification & falsification refuters (Placebo, Random Common Cause, Data Subset), EconML `CausalForestDML` / `LinearDML` ATE & regime CATE estimation, and automated Confounder/Collider auditing.
+
 ## 3. Clustering & Decision Rules
 - **`kmean`**: Unsupervised KMeans clustering on 2D feature pairs $(F_1, F_2)$ to measure target label separability and purity.
 - **`visual_regions`**: Quantile grid discretization and 2D bounding-box decision rule generation (`IF F1 IN [...] AND F2 IN [...] THEN Class X`).

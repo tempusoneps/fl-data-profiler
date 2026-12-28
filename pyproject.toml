@@ -6,9 +6,12 @@ readme = "README.md"
 requires-python = ">=3.12,<3.14"
 dependencies = [
     "autofcholv",
+    "dowhy>=0.12",
+    "econml>=0.16",
     "flaml>=2.6.0",
     "labelohlcv",
     "matplotlib>=3.10.8",
+    "networkx>=3.0,<3.5",
     "numpy>=2.2.6",
     "pandas>=2.3.0,<3.0.0",
     "pyarrow>=18.0.0",
@@ -17,6 +20,7 @@ dependencies = [
     "shap>=0.48.0",
     "signalx",
     "statsmodels>=0.14.6",
+    "tigramite>=5.2",
     "tqdm>=4.67.0",
     "xgboost>=3.0.0",
 ]

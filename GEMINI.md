@@ -126,6 +126,7 @@ AI agents must **NEVER** execute `fldataprofiler fit` (or `uv run fldataprofiler
 │   ├── alphalens.md                  # Factor tearsheet analysis documentation.
 │   ├── autogluon.md                  # AutoGluon AutoML documentation.
 │   ├── boruta.md                     # Boruta feature selection documentation.
+│   ├── causal_inference.md           # Causal inference (DoWhy + EconML + Tigramite) documentation.
 │   ├── eda.md                        # Exploratory data analysis documentation.
 │   ├── feature_interactions.md       # Pairwise feature interaction documentation.
 │   ├── flaml.md                      # FLAML AutoML documentation.
@@ -182,6 +183,7 @@ AI agents must **NEVER** execute `fldataprofiler fit` (or `uv run fldataprofiler
 │       ├── automl_flaml.py           # FLAML lightweight AutoML module.
 │       ├── automl_pycaret.py         # PyCaret low-code AutoML module.
 │       ├── boruta.py                 # Boruta all-relevant selection module.
+│       ├── causal_inference.py       # Causal inference (DoWhy + EconML + Tigramite) module.
 │       ├── eda.py                    # Exploratory data analysis module.
 │       ├── feature_interactions.py   # Pairwise feature interaction module.
 │       ├── information_coefficient.py# Walk-forward IC module.
@@ -222,6 +224,7 @@ AI agents must **NEVER** execute `fldataprofiler fit` (or `uv run fldataprofiler
 └── tests/                            # Automated test suite.
     ├── test_alphalens_analysis.py    # Tests for alphalens module.
     ├── test_automl.py                # Tests for AutoML modules.
+    ├── test_causal_inference.py      # Tests for causal_inference module.
     ├── test_cli_prune.py             # Tests for prune CLI command.
     ├── test_eda.py                   # Tests for EDA module.
     ├── test_feature_pruner.py        # Tests for feature pruning engine.

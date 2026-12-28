@@ -6,6 +6,7 @@ from fldataprofiler.modules.automl_flaml import FLAMLRelationshipsModule
 from fldataprofiler.modules.automl_pycaret import PyCaretRelationshipsModule
 from fldataprofiler.modules.base import ProfilingModule
 from fldataprofiler.modules.boruta import BorutaRelationshipsModule
+from fldataprofiler.modules.causal_inference import CausalInferenceModule
 from fldataprofiler.modules.eda import EdaModule
 from fldataprofiler.modules.feature_interactions import FeatureInteractionsModule
 from fldataprofiler.modules.information_coefficient import InformationCoefficientModule
@@ -19,8 +20,8 @@ from fldataprofiler.modules.permutation_importance_ts import (
 from fldataprofiler.modules.probability import ProbabilityModule
 from fldataprofiler.modules.probability_2d import Probability2DModule
 from fldataprofiler.modules.probability_3d import Probability3DModule
-from fldataprofiler.modules.probability_coverage import ProbabilityCoverageModule
 from fldataprofiler.modules.probability_bayes import ProbabilityBayesModule
+from fldataprofiler.modules.probability_coverage import ProbabilityCoverageModule
 from fldataprofiler.modules.probability_drift import ProbabilityDriftModule
 from fldataprofiler.modules.probability_kellycriterion import (
     ProbabilityKellyCriterionModule,
@@ -46,6 +47,11 @@ _MODULES: dict[str, ProfilingModule] = {
     "alphalens_analysis": AlphalensAnalysisModule(),
     "autogluon": AutoGluonRelationshipsModule(),
     "boruta": BorutaRelationshipsModule(),
+    "causal": CausalInferenceModule(),
+    "causal_inference": CausalInferenceModule(),
+    "causality": CausalInferenceModule(),
+    "dml": CausalInferenceModule(),
+    "dowhy": CausalInferenceModule(),
     "eda": EdaModule(),
     "feature_interactions": FeatureInteractionsModule(),
     "flaml": FLAMLRelationshipsModule(),
